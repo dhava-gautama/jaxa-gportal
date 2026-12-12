@@ -1,0 +1,55 @@
+# Secrets & credentials — NEVER commit
+privatekey.key
+*.pem
+*.key
+!.gitignore
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Download / working outputs
+downloads/
+data/
+output/
+outputs/
+results.xml
+files.lst
+*.part
+manifests/
+*.manifest.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local scratch
+tmp/
+/tmp/
+*.log
+
+# Official JAXA docs / archives — download from JAXA; do not republish
+*.pdf
+sample_shell_script_en.zip
+GPortalUserManual_en.pdf
+references/offline/
+vendor/**/*.pdf

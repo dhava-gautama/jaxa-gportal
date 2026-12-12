@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jaxa-gportal"
+version = "0.1.0"
+description = "Lean JAXA G-Portal toolkit: CSW search, SFTP download, inspect/subset, cite"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "jaxa-gportal contributors" }]
+keywords = ["JAXA", "G-Portal", "CSW", "SFTP", "Earth observation", "remote sensing"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = []
+
+[project.optional-dependencies]
+sci = ["h5py", "xarray", "netCDF4"]
+sftp = ["paramiko>=5.0"]
+# Aliases kept for compatibility with earlier extra names
+inspect = ["h5py", "xarray", "netCDF4"]
+all = ["paramiko>=5.0", "h5py", "xarray", "netCDF4"]
+
+[project.scripts]
+gportal = "gportal.cli:main"
+jaxa-gportal = "gportal.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/dhava-gautama/jaxa-gportal"
+Repository = "https://github.com/dhava-gautama/jaxa-gportal"
+Issues = "https://github.com/dhava-gautama/jaxa-gportal/issues"
+Documentation = "https://www.gportal.jaxa.jp/"
+
+[tool.setuptools.packages.find]
+include = ["gportal*"]

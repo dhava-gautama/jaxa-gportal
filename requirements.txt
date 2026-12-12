@@ -1,0 +1,6 @@
+# Core: Python stdlib + OpenSSH sftp — no required deps.
+# Prefer: pip install -e ".[sci]" or pip install -e ".[sftp]"
+#
+# Optional extras (also declared in pyproject.toml):
+#   sci  → h5py, xarray, netCDF4
+#   sftp → paramiko>=5.0
